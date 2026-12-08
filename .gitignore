@@ -1,0 +1,14 @@
+.env
+.env.*
+*.tfstate*
+*.tfvars
+.terraform/
+*.pem
+*.key
+*.pfx
+*.p12
+*.evtx
+*.log
+*.rdp
+credentials*.json
+service-account*.json
